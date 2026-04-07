@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.DIalleku">
+        
+        <activity android:name=".QuizLoadingActivity" android:exported="false" />
+        <activity android:name=".GameLoadingActivity" android:exported="false" />
+        <activity android:name=".VideoLoadingActivity" android:exported="false" />
+        <activity android:name=".VideoQuizActivity" android:exported="false" />
+        <activity android:name=".PerfectScoreActivity" android:exported="false" />
+        <activity android:name=".AchievementsActivity" android:exported="false" />
+        <activity android:name=".DictionaryActivity" android:exported="false" />
+        <activity android:name=".ComboStreakActivity" android:theme="@style/Theme.DIalleku" android:exported="false" />
+        <activity android:name=".StreakActivity" android:exported="false" />
+        <activity android:name=".AddProfileActivity" android:exported="false" />
+        <activity android:name=".LearningStyleSelectActivity" android:exported="false" />
+        <activity android:name=".GameTypeSelectActivity" android:exported="false" />
+        <activity android:name=".GameOrderingActivity" android:exported="false" />
+        <activity android:name=".GameMatchingActivity" android:exported="false" />
+        <activity android:name=".GameTypingActivity" android:exported="false" />
+        <activity android:name=".SupportActivity" android:exported="false" />
+        <activity android:name=".SettingsActivity" android:exported="false" />
+        <activity android:name=".VideoSessionActivity" android:exported="false" />
+        <activity android:name=".VideoSessionActivityAdventure" android:exported="false" />
+        <activity android:name=".GameOverActivity" />
+        <activity android:name=".ForgotPasswordActivity" />
+        <activity android:name=".ReviewActivity" android:exported="false" />
+
+        <activity
+            android:name=".LeaderboardActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ProgressActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ResultActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ScenarioSelectActivity"
+            android:exported="false" />
+        <activity
+            android:name=".LoginActivity"
+            android:exported="false" />
+        <activity
+            android:name=".RegisterActivity"
+            android:exported="false" />
+
+        <activity android:name=".ProfileActivity" android:exported="false"/>
+
+        <activity android:name=".GameActivity" />
+        <activity android:name=".DialectSelectActivity" />
+        <activity android:name=".MainMenuActivity" />
+        <activity android:name=".LevelMapActivity"/>
+        
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>

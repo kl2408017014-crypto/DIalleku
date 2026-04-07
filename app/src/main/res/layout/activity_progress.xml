@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0F172A"> <!-- Biru Gelap yang sangat dalam/clean -->
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipToPadding="false"
+        android:paddingBottom="100dp"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <!-- Header Section -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Your Journey"
+                android:textColor="@android:color/white"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:letterSpacing="-0.02" />
+
+            <!-- Level Circle Badge -->
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="32dp"
+                android:gravity="center">
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/levelBadge"
+                    android:layout_width="120dp"
+                    android:layout_height="120dp"
+                    app:cardCornerRadius="60dp"
+                    app:cardBackgroundColor="#1E293B"
+                    app:strokeWidth="4dp"
+                    app:strokeColor="#FFB300"
+                    app:cardElevation="10dp">
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center"
+                        android:orientation="vertical">
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="LVL"
+                            android:textColor="#80FFFFFF"
+                            android:textSize="12sp"
+                            android:textStyle="bold" />
+                        <TextView
+                            android:id="@+id/tvLevel"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="1"
+                            android:textColor="#FFB300"
+                            android:textSize="36sp"
+                            android:textStyle="bold" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+            </RelativeLayout>
+
+            <!-- Main XP Bar -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginTop="24dp"
+                android:gravity="center">
+                <ProgressBar
+                    android:id="@+id/pbXpMain"
+                    style="?android:attr/progressBarStyleHorizontal"
+                    android:layout_width="200dp"
+                    android:layout_height="8dp"
+                    android:progress="30"
+                    android:progressTint="#4CAF50"
+                    android:progressBackgroundTint="#33FFFFFF" />
+                <TextView
+                    android:id="@+id/tvXP"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:text="150 / 500 XP"
+                    android:textColor="#B3FFFFFF"
+                    android:textSize="14sp" />
+            </LinearLayout>
+
+            <!-- Mastery Dashboard Card -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="40dp"
+                app:cardCornerRadius="24dp"
+                app:cardBackgroundColor="#1E293B"
+                app:cardElevation="0dp"
+                app:strokeWidth="1dp"
+                app:strokeColor="#10FFFFFF">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="24dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="CATEGORY MASTERY"
+                        android:textColor="#80FFFFFF"
+                        android:textSize="11sp"
+                        android:textStyle="bold"
+                        android:letterSpacing="0.1"
+                        android:layout_marginBottom="24dp"/>
+
+                    <!-- Item: Quiz -->
+                    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="20dp">
+                        <TextView android:id="@+id/iconQuiz" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="📝" android:textSize="18sp"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toEndOf="@id/iconQuiz" android:layout_marginStart="12dp" android:text="Quiz Session" android:textColor="@android:color/white" android:textStyle="bold"/>
+                        <ProgressBar android:id="@+id/pbCatQuiz" style="?android:attr/progressBarStyleHorizontal" android:layout_width="match_parent" android:layout_height="4dp" android:layout_marginTop="28dp" android:progressTint="#2196F3" />
+                    </RelativeLayout>
+
+                    <!-- Item: Ordering -->
+                    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="20dp">
+                        <TextView android:id="@+id/iconOrder" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🧩" android:textSize="18sp"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toEndOf="@id/iconOrder" android:layout_marginStart="12dp" android:text="Sentence Ordering" android:textColor="@android:color/white" android:textStyle="bold"/>
+                        <ProgressBar android:id="@+id/pbCatOrdering" style="?android:attr/progressBarStyleHorizontal" android:layout_width="match_parent" android:layout_height="4dp" android:layout_marginTop="28dp" android:progressTint="#FFB300" />
+                    </RelativeLayout>
+
+                    <!-- Item: Matching -->
+                    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="20dp">
+                        <TextView android:id="@+id/iconMatch" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🤝" android:textSize="18sp"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toEndOf="@id/iconMatch" android:layout_marginStart="12dp" android:text="Word Matching" android:textColor="@android:color/white" android:textStyle="bold"/>
+                        <ProgressBar android:id="@+id/pbCatMatching" style="?android:attr/progressBarStyleHorizontal" android:layout_width="match_parent" android:layout_height="4dp" android:layout_marginTop="28dp" android:progressTint="#00BCD4" />
+                    </RelativeLayout>
+
+                    <!-- Item: Writing -->
+                    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="20dp">
+                        <TextView android:id="@+id/iconWrite" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="✍️" android:textSize="18sp"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toEndOf="@id/iconWrite" android:layout_marginStart="12dp" android:text="Sentence Writing" android:textColor="@android:color/white" android:textStyle="bold"/>
+                        <ProgressBar android:id="@+id/pbCatTyping" style="?android:attr/progressBarStyleHorizontal" android:layout_width="match_parent" android:layout_height="4dp" android:layout_marginTop="28dp" android:progressTint="#9C27B0" />
+                    </RelativeLayout>
+
+                    <!-- Item: Video -->
+                    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <TextView android:id="@+id/iconVideo" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🎥" android:textSize="18sp"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toEndOf="@id/iconVideo" android:layout_marginStart="12dp" android:text="Video Learning" android:textColor="@android:color/white" android:textStyle="bold"/>
+                        <ProgressBar android:id="@+id/pbCatVideo" style="?android:attr/progressBarStyleHorizontal" android:layout_width="match_parent" android:layout_height="4dp" android:layout_marginTop="28dp" android:progressTint="#4CAF50" />
+                    </RelativeLayout>
+
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Consistent Floating Bottom Navigation -->
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="72dp"
+        android:layout_gravity="bottom"
+        android:layout_margin="24dp"
+        app:cardCornerRadius="36dp"
+        app:cardElevation="12dp"
+        app:cardBackgroundColor="#1E293B"
+        app:strokeWidth="1dp"
+        app:strokeColor="#1FFFFFFF">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:orientation="horizontal">
+            <TextView android:id="@+id/tvNavHome" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Home" android:textColor="#94A3B8" android:gravity="center" />
+            <TextView android:id="@+id/tvNavProgress" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Progress" android:textColor="#38BDF8" android:textStyle="bold" android:gravity="center" />
+            <TextView android:id="@+id/tvNavProfile" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Profile" android:textColor="#94A3B8" android:gravity="center" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+</FrameLayout>

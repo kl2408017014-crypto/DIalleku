@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="12dp"
+    android:layout_marginVertical="6dp"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="4dp"
+    app:cardBackgroundColor="#FFFFFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/tvMalay"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Saya"
+            android:textColor="#1A2B44"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvEnglish"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="English: I / Me"
+            android:textColor="#757575"
+            android:textSize="14sp"
+            android:textStyle="italic"
+            android:layout_marginBottom="12dp"/>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#EEEEEE"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Dialect Rows -->
+        <!-- Kelantan -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="6dp" android:gravity="center_vertical">
+            <TextView android:layout_width="85dp" android:layout_height="wrap_content" android:text="Kelantan" android:textSize="10sp" android:textStyle="bold" android:textColor="#FFFFFF" android:background="#4CAF50" android:gravity="center" android:paddingVertical="2dp"/>
+            <TextView android:id="@+id/tvKelantan" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="12dp" android:text="Kawe" android:textColor="#1A2B44" android:textSize="14sp" android:textStyle="bold" />
+        </LinearLayout>
+
+        <!-- Kedah -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="6dp" android:gravity="center_vertical">
+            <TextView android:layout_width="85dp" android:layout_height="wrap_content" android:text="Kedah" android:textSize="10sp" android:textStyle="bold" android:textColor="#FFFFFF" android:background="#2196F3" android:gravity="center" android:paddingVertical="2dp"/>
+            <TextView android:id="@+id/tvKedah" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="12dp" android:text="Cek" android:textColor="#1A2B44" android:textSize="14sp" android:textStyle="bold" />
+        </LinearLayout>
+
+        <!-- Terengganu -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="6dp" android:gravity="center_vertical">
+            <TextView android:layout_width="85dp" android:layout_height="wrap_content" android:text="Terengganu" android:textSize="10sp" android:textStyle="bold" android:textColor="#FFFFFF" android:background="#FF9800" android:gravity="center" android:paddingVertical="2dp"/>
+            <TextView android:id="@+id/tvTerengganu" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="12dp" android:text="Ambe" android:textColor="#1A2B44" android:textSize="14sp" android:textStyle="bold" />
+        </LinearLayout>
+
+        <!-- Sabah -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="6dp" android:gravity="center_vertical">
+            <TextView android:layout_width="85dp" android:layout_height="wrap_content" android:text="Sabah" android:textSize="10sp" android:textStyle="bold" android:textColor="#FFFFFF" android:background="#E91E63" android:gravity="center" android:paddingVertical="2dp"/>
+            <TextView android:id="@+id/tvSabah" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="12dp" android:text="Sia" android:textColor="#1A2B44" android:textSize="14sp" android:textStyle="bold" />
+        </LinearLayout>
+
+        <!-- Sarawak -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+            <TextView android:layout_width="85dp" android:layout_height="wrap_content" android:text="Sarawak" android:textSize="10sp" android:textStyle="bold" android:textColor="#FFFFFF" android:background="#9C27B0" android:gravity="center" android:paddingVertical="2dp"/>
+            <TextView android:id="@+id/tvSarawak" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="12dp" android:text="Kamek" android:textColor="#1A2B44" android:textSize="14sp" android:textStyle="bold" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginTop="16dp"
+            android:text="Tap to see examples"
+            android:textSize="11sp"
+            android:textStyle="bold"
+            android:textColor="#BDBDBD"/>
+
+        <!-- ✅ Example Section -->
+        <LinearLayout
+            android:id="@+id/layoutExample"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone"
+            android:layout_marginTop="12dp"
+            android:background="#F5F7F9"
+            android:padding="12dp">
+            <TextView android:id="@+id/tvExKelantan" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="13sp" android:textColor="#1A2B44" android:layout_marginBottom="4dp"/>
+            <TextView android:id="@+id/tvExKedah" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="13sp" android:textColor="#1A2B44" android:layout_marginBottom="4dp"/>
+            <TextView android:id="@+id/tvExTerengganu" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="13sp" android:textColor="#1A2B44" android:layout_marginBottom="4dp"/>
+            <TextView android:id="@+id/tvExSabah" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="13sp" android:textColor="#1A2B44" android:layout_marginBottom="4dp"/>
+            <TextView android:id="@+id/tvExSarawak" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="#1A2B44" android:textSize="13sp"/>
+        </LinearLayout>
+
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

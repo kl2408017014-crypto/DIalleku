@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "702285710648",
+    "project_id": "dialleku",
+    "storage_bucket": "dialleku.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:702285710648:android:3f1449a4971e950de7edcd",
+        "android_client_info": {
+          "package_name": "com.example.dialleku"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "702285710648-1nm9192d3o7fp4quhcv1uan0brr5n7j7.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.dialleku",
+            "certificate_hash": "6ee2a8d589ea518323c57e344f55a01a19346b82"
+          }
+        },
+        {
+          "client_id": "702285710648-sidov3i093kab85jfhm9bfqmuf5jmenv.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAoocPCWj9l3-ADjsh8tWID9qyU7uFikGU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "702285710648-sidov3i093kab85jfhm9bfqmuf5jmenv.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

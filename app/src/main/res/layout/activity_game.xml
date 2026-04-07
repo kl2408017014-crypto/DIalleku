@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Adventure Background -->
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+        android:src="@drawable/bg_main_menu"
+        tools:ignore="ContentDescription" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#66000000" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Top HUD (Progress) -->
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp">
+
+            <ImageView
+                android:id="@+id/btnExit"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:src="@android:drawable/ic_menu_close_clear_cancel"
+                app:tint="@android:color/white"
+                tools:ignore="ContentDescription" />
+
+            <ProgressBar
+                android:id="@+id/pbQuestion"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="match_parent"
+                android:layout_height="12dp"
+                android:layout_centerVertical="true"
+                android:layout_marginStart="48dp"
+                android:layout_marginEnd="48dp"
+                android:progress="30"
+                android:progressTint="#4CAF50"
+                android:progressBackgroundTint="#33FFFFFF" />
+            
+        </RelativeLayout>
+
+        <!-- Character & Speech Bubble Area -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="32dp"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <!-- Speech Bubble Card (Dual Language Prompt) -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardCornerRadius="24dp"
+                app:cardElevation="0dp"
+                app:cardBackgroundColor="@android:color/white">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:padding="20dp"
+                    android:orientation="vertical"
+                    android:gravity="center">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Translate to Dialect:"
+                        android:textColor="#66000000"
+                        android:textSize="10sp"
+                        android:textStyle="bold"
+                        android:letterSpacing="0.1" />
+
+                    <!-- Standard Malay -->
+                    <TextView
+                        android:id="@+id/tvStandard"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:text="Saya mahu nasi lemak satu."
+                        android:textAlignment="center"
+                        android:textColor="#1A2B44"
+                        android:textSize="20sp"
+                        android:textStyle="bold" />
+
+                    <!-- English Translation -->
+                    <TextView
+                        android:id="@+id/tvEnglishStandard"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:text="I want one nasi lemak."
+                        android:textAlignment="center"
+                        android:textColor="#661A2B44"
+                        android:textSize="14sp"
+                        android:fontStyle="italic" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <View
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:background="@android:color/white"
+                android:rotation="45"
+                android:layout_marginTop="-10dp" />
+
+            <!-- Gantikan Lottie dengan ImageView bijok -->
+            <ImageView
+                android:id="@+id/imgMascot"
+                android:layout_width="160dp"
+                android:layout_height="200dp"
+                android:layout_marginTop="8dp"
+                android:src="@drawable/bijok"
+                tools:ignore="ContentDescription" />
+        </LinearLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+
+        <!-- Answers Section -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnOptionA"
+                android:layout_width="match_parent"
+                android:layout_height="64dp"
+                android:text="Option A"
+                android:textAllCaps="false"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                app:cornerRadius="20dp"
+                app:backgroundTint="#F5F5F5"
+                android:textColor="#1A2B44"
+                app:strokeWidth="2dp"
+                app:strokeColor="#E0E0E0"
+                style="@style/Widget.Material3.Button.ElevatedButton" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnOptionB"
+                android:layout_width="match_parent"
+                android:layout_height="64dp"
+                android:layout_marginTop="12dp"
+                android:text="Option B"
+                android:textAllCaps="false"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                app:cornerRadius="20dp"
+                app:backgroundTint="#F5F5F5"
+                android:textColor="#1A2B44"
+                app:strokeWidth="2dp"
+                app:strokeColor="#E0E0E0"
+                style="@style/Widget.Material3.Button.ElevatedButton" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnOptionC"
+                android:layout_width="match_parent"
+                android:layout_height="64dp"
+                android:layout_marginTop="12dp"
+                android:text="Option C"
+                android:textAllCaps="false"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                app:cornerRadius="20dp"
+                app:backgroundTint="#F5F5F5"
+                android:textColor="#1A2B44"
+                app:strokeWidth="2dp"
+                app:strokeColor="#E0E0E0"
+                style="@style/Widget.Material3.Button.ElevatedButton" />
+        </LinearLayout>
+
+        <!-- Footer / Continue Button -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnNext"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:layout_marginTop="24dp"
+            android:text="CONTINUE"
+            android:textStyle="bold"
+            android:visibility="gone"
+            app:backgroundTint="#FFB300"
+            app:cornerRadius="20dp"
+            android:textColor="#1A2B44" />
+
+    </LinearLayout>
+
+    <!-- Streak/Fire Overlay -->
+    <LinearLayout
+        android:id="@+id/streakOverlay"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:visibility="gone"
+        android:elevation="20dp">
+        
+        <com.airbnb.lottie.LottieAnimationView
+            android:id="@+id/lottieStreakFire"
+            android:layout_width="200dp"
+            android:layout_height="200dp"
+            app:lottie_rawRes="@raw/success"
+            app:lottie_autoPlay="false"
+            app:lottie_loop="false" />
+
+        <TextView
+            android:id="@+id/tvStreakMessage"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="3 IN A ROW!"
+            android:textColor="#FFB300"
+            android:textSize="32sp"
+            android:textStyle="bold"
+            android:shadowColor="#000000"
+            android:shadowDx="2"
+            android:shadowDy="2"
+            android:shadowRadius="4" />
+    </LinearLayout>
+
+    <!-- Feedback Overlay -->
+    <com.airbnb.lottie.LottieAnimationView
+        android:id="@+id/lottieFeedback"
+        android:layout_width="250dp"
+        android:layout_height="250dp"
+        android:layout_gravity="center"
+        android:visibility="gone"
+        app:lottie_autoPlay="false"
+        app:lottie_loop="false"
+        android:elevation="10dp" />
+
+</FrameLayout>

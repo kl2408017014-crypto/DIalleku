@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:cardCornerRadius="32dp"
+    app:cardElevation="0dp"
+    app:cardBackgroundColor="@android:color/transparent">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:padding="4dp">
+
+        <!-- Main Content Box -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="70dp"
+            app:cardCornerRadius="28dp"
+            app:cardElevation="8dp"
+            app:cardBackgroundColor="#FFFFFF"
+            app:strokeWidth="2dp"
+            app:strokeColor="#FFB300">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingTop="80dp"
+                android:paddingBottom="32dp"
+                android:paddingHorizontal="24dp"
+                android:gravity="center">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="NEW MILESTONE REACHED!"
+                    android:textColor="#FFB300"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    android:letterSpacing="0.2" />
+
+                <TextView
+                    android:id="@+id/tvAchievementName"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="Achievement Name"
+                    android:textColor="#1A2B44"
+                    android:textSize="26sp"
+                    android:textStyle="bold"
+                    android:textAlignment="center" />
+
+                <View
+                    android:layout_width="40dp"
+                    android:layout_height="3dp"
+                    android:background="#E2E8F0"
+                    android:layout_marginVertical="16dp" />
+
+                <TextView
+                    android:id="@+id/tvAchievementDesc"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Description of the amazing feat you just accomplished!"
+                    android:textColor="#64748B"
+                    android:textSize="15sp"
+                    android:textAlignment="center"
+                    android:lineSpacingExtra="4dp" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnCollectAchievement"
+                    android:layout_width="match_parent"
+                    android:layout_height="60dp"
+                    android:layout_marginTop="32dp"
+                    android:text="CLAIM BADGE"
+                    android:textStyle="bold"
+                    android:textSize="16sp"
+                    app:cornerRadius="18dp"
+                    app:backgroundTint="#1A2B44"
+                    android:textColor="#FFFFFF"
+                    app:elevation="4dp" />
+
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Dynamic Icon Section -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="140dp"
+            android:layout_height="140dp"
+            android:layout_gravity="top|center_horizontal"
+            app:cardCornerRadius="70dp"
+            app:cardElevation="14dp"
+            app:cardBackgroundColor="#FFFFFF"
+            app:strokeWidth="4dp"
+            app:strokeColor="#1A2B44">
+
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+                
+                <!-- This image will change based on the achievement earned -->
+                <ImageView
+                    android:id="@+id/imgAchievementIcon"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:padding="20dp"
+                    android:src="@drawable/tropi"
+                    android:scaleType="fitCenter" />
+
+                <!-- Celebration Animation -->
+                <com.airbnb.lottie.LottieAnimationView
+                    android:id="@+id/lottieAchievement"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    app:lottie_rawRes="@raw/success"
+                    app:lottie_autoPlay="true"
+                    app:lottie_loop="true"
+                    android:scaleType="centerInside" />
+            </FrameLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+    </FrameLayout>
+</com.google.android.material.card.MaterialCardView>
